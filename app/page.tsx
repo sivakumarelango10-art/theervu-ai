@@ -283,10 +283,10 @@ export default function Page() {
   }
 
   return (
-    <main className="min-h-screen overflow-hidden bg-white text-slate-900">
+    <main className="min-h-screen overflow-hidden bg-[#f7f9fc] text-slate-900">
       {/* Navigation */}
-      <header className="sticky top-0 z-50 border-b border-slate-100 bg-white/95 backdrop-blur-md">
-        <div className="mx-auto flex h-[72px] max-w-[1180px] items-center justify-between px-5 lg:px-8">
+      <header className="sticky top-0 z-50 border-b border-slate-200/70 bg-white/85 shadow-[0_8px_30px_-26px_rgba(15,35,70,0.35)] backdrop-blur-xl">
+        <div className="mx-auto flex h-[76px] max-w-[1240px] items-center justify-between px-5 lg:px-8">
           <Link href="#top" className="flex items-center" aria-label="TheervuAI home">
             <Image
               src={logoUrl}
@@ -300,7 +300,7 @@ export default function Page() {
           <nav className="hidden items-center gap-8 md:flex" aria-label="Main navigation">
             <Link
               href="/before-you-go"
-              className="text-sm font-medium text-slate-600 transition-colors hover:text-[#12366b]"
+              className="text-sm font-semibold text-slate-600 transition-colors hover:text-[#12366b]"
             >
               Before You Go
             </Link>
@@ -382,8 +382,8 @@ export default function Page() {
       </header>
 
       {/* Hero Section */}
-      <section id="top" className="relative border-b border-slate-100 bg-[#fbfcfe] pt-8 pb-14 sm:pt-12 sm:pb-18">
-        <div className="mx-auto max-w-[1180px] px-5 lg:px-8">
+      <section id="top" className="relative isolate border-b border-slate-200/70 bg-[radial-gradient(ellipse_at_50%_0%,rgba(214,234,248,0.72),transparent_58%),linear-gradient(180deg,#f5f9ff_0%,#ffffff_78%)] pb-16 pt-12 sm:pt-16 sm:pb-24">
+        <div className="mx-auto max-w-[1240px] px-5 lg:px-8">
           {/* Top text block: Headline, Description, Plain-language answers */}
           <motion.div
             initial="hidden"
@@ -391,15 +391,16 @@ export default function Page() {
             variants={fadeInUp}
             className="mx-auto max-w-3xl text-center"
           >
-            <h1 className="text-3xl font-semibold leading-[1.12] tracking-[-0.04em] text-[#102b57] sm:text-4xl lg:text-[46px] text-balance">
+            <div className="mx-auto mb-6 inline-flex items-center gap-2 rounded-full border border-[#cfe0f2] bg-white/80 px-3.5 py-1.5 text-[11px] font-bold uppercase tracking-[.16em] text-[#315d88] shadow-sm"><span className="h-1.5 w-1.5 rounded-full bg-[#159b81]" /> A clearer way to move forward</div>
+            <h1 className="text-4xl font-bold leading-[1.06] tracking-[-0.055em] text-[#102b57] sm:text-5xl lg:text-[64px] text-balance">
               Turn confusion into a clear next step.
             </h1>
-            <p className="mx-auto mt-3.5 max-w-2xl text-sm leading-relaxed text-slate-600 sm:text-base text-pretty">
+            <p className="mx-auto mt-5 max-w-2xl text-base leading-8 text-slate-600 sm:text-lg text-pretty">
               TheervuAI helps you understand complex situations, prepare with confidence, and
               move forward with guidance you can trust.
             </p>
 
-            <div className="mt-4 flex flex-wrap items-center justify-center gap-x-6 gap-y-1.5 text-xs font-medium text-slate-500">
+            <div className="mt-6 flex flex-wrap items-center justify-center gap-x-7 gap-y-2 text-xs font-semibold text-slate-600">
               <span className="flex items-center gap-1.5">
                 <Check size={14} className="text-[#159b81] shrink-0" /> Plain-language answers
               </span>
@@ -415,24 +416,24 @@ export default function Page() {
             initial="hidden"
             animate="visible"
             variants={fadeInUp}
-            className="relative mx-auto mt-7 max-w-[760px]"
+            className="relative mx-auto mt-12 max-w-[820px]"
           >
             <div
-              className="absolute -top-10 left-1/2 h-36 w-72 -translate-x-1/2 rounded-full bg-[#e4f7f3] blur-3xl pointer-events-none"
+              className="pointer-events-none absolute -top-14 left-1/2 h-56 w-[34rem] -translate-x-1/2 rounded-full bg-[#c9e7f1]/70 blur-3xl"
               aria-hidden="true"
             />
-            <Card className="relative overflow-hidden rounded-2xl border-slate-200/90 bg-white p-2 shadow-xl shadow-slate-200/50 sm:p-3">
-              <div className="rounded-xl border border-slate-100 bg-[#fbfcfe] p-5 sm:p-7">
+            <Card className="relative overflow-hidden rounded-[28px] border border-white/90 bg-white/95 p-2 shadow-[0_30px_90px_-42px_rgba(21,54,91,0.34)] ring-1 ring-slate-200/70 sm:p-3">
+              <div className="rounded-[22px] border border-slate-100/90 bg-[linear-gradient(145deg,#fbfdff_0%,#f7fafc_100%)] p-5 sm:p-8">
                 <div className="mb-5 flex items-center justify-between">
                   <div>
-                    <p className="text-xs font-semibold uppercase tracking-[.14em] text-slate-400">
+                    <p className="text-[10px] font-bold uppercase tracking-[.18em] text-[#66809c]">
                       Your starting point
                     </p>
-                    <h2 className="mt-1 text-base font-semibold text-[#243b61]">
+                    <h2 className="mt-1.5 text-xl font-bold tracking-[-.025em] text-[#18385f]">
                       What would you like to solve?
                     </h2>
                   </div>
-                  <div className="flex h-9 w-9 items-center justify-center rounded-full bg-slate-100 text-slate-600">
+                  <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#eaf2fa] text-slate-600 ring-1 ring-[#dbe8f4]">
                     <Compass size={18} className="text-[#12366b]" />
                   </div>
                 </div>
@@ -444,7 +445,7 @@ export default function Page() {
                       name="question"
                       render={({ field }) => (
                         <FormItem>
-                          <div className="rounded-xl border border-slate-200 bg-white p-3 shadow-2xs transition-all focus-within:border-[#12366b] focus-within:ring-3 focus-within:ring-[#12366b]/10">
+                          <div className="rounded-2xl border border-slate-200/90 bg-white p-4 shadow-[0_8px_24px_-22px_rgba(15,35,70,0.5)] transition-all focus-within:border-[#7d9dbc] focus-within:ring-4 focus-within:ring-[#12366b]/[0.07]">
                             <FormControl>
                               <Textarea
                                 {...field}
@@ -464,7 +465,7 @@ export default function Page() {
                                   }
                                 }}
                                 placeholder="For example: I need to prepare for a hospital visit, understand an official notice, or clarify next steps..."
-                                className="min-h-[96px] w-full resize-none border-0 bg-transparent p-0 text-sm leading-relaxed text-[#243b61] shadow-none outline-none placeholder:text-slate-400 focus-visible:ring-0"
+                                className="min-h-[124px] w-full resize-none border-0 bg-transparent p-0 text-[15px] leading-7 text-[#243b61] shadow-none outline-none placeholder:text-slate-400 focus-visible:ring-0"
                               />
                             </FormControl>
                             <div className="mt-2.5 flex items-center justify-between pt-1">
@@ -537,7 +538,7 @@ export default function Page() {
                                 disabled={loading}
                                 aria-disabled={loading}
                                 aria-label={loading ? 'Generating AI response, please wait' : 'Submit your question'}
-                                className="h-8 gap-1.5 bg-[#12366b] px-3.5 text-xs font-semibold text-white hover:bg-[#0d2a55] whitespace-nowrap"
+                                className="h-10 gap-2 rounded-xl bg-[#12366b] px-5 text-xs font-bold text-white shadow-md shadow-[#12366b]/15 transition-all hover:-translate-y-0.5 hover:bg-[#0d2a55] hover:shadow-lg hover:shadow-[#12366b]/20 whitespace-nowrap"
                               >
                                 {loading ? (
                                   <>
@@ -678,14 +679,14 @@ export default function Page() {
                   )}
                 </AnimatePresence>
 
-                <div className="mt-5 flex flex-wrap items-center gap-2">
+                <div className="mt-6 flex flex-wrap items-center gap-2.5">
                   <span className="text-xs font-medium text-slate-400">Try asking:</span>
                   {quickPrompts.map((item) => (
                     <button
                       key={item}
                       type="button"
                       onClick={() => handlePromptClick(item)}
-                      className="rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-medium text-slate-600 transition-all hover:border-slate-300 hover:bg-slate-50 hover:text-slate-900 whitespace-nowrap"
+                      className="rounded-full border border-[#d9e3ed] bg-white px-3.5 py-2 text-xs font-semibold text-[#47617b] shadow-[0_2px_6px_rgba(15,35,70,0.03)] transition-all hover:-translate-y-0.5 hover:border-[#9eb7cf] hover:bg-[#f4f8fc] hover:text-[#12366b] whitespace-nowrap"
                     >
                       {item}
                     </button>
@@ -698,7 +699,7 @@ export default function Page() {
       </section>
 
       {/* How it works Section - Clean, beautifully structured layout */}
-      <section id="how-it-works" className="border-b border-slate-100 bg-[#f8fafc]/50 py-20 lg:py-28">
+      <section id="how-it-works" className="border-b border-slate-200/70 bg-white py-20 lg:py-28">
         <div className="mx-auto max-w-[1180px] px-5 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
             <span className="text-xs font-bold uppercase tracking-[.18em] text-[#159b81]">
@@ -748,7 +749,7 @@ export default function Page() {
       </section>
 
       {/* Capabilities Section */}
-      <section id="capabilities" className="mx-auto max-w-[1180px] px-5 py-20 lg:px-8 lg:py-28">
+      <section id="capabilities" className="mx-auto max-w-[1240px] px-5 py-20 lg:px-8 lg:py-28">
         <div className="max-w-[620px]">
           <span className="text-xs font-bold uppercase tracking-[.16em] text-[#159b81]">
             One trusted place to begin
@@ -852,8 +853,8 @@ export default function Page() {
 
       {/* Trust & Principles Section */}
       <section
-        id="trust"
-        className="mx-auto grid max-w-[1180px] gap-12 px-5 py-20 lg:grid-cols-[.9fr_1.1fr] lg:items-center lg:px-8 lg:py-28"
+        id="trust-principles"
+        className="mx-auto grid max-w-[1240px] gap-12 px-5 py-20 lg:grid-cols-[.9fr_1.1fr] lg:items-center lg:px-8 lg:py-28"
       >
         <div>
           <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#eff8f5] text-[#159b81]">
@@ -935,7 +936,7 @@ export default function Page() {
       </section>
 
       {/* Trust, Privacy & Official Verification Section */}
-      <section id="trust" className="border-t border-slate-100 bg-white py-16 scroll-mt-20">
+      <section id="trust" className="border-t border-slate-200/70 bg-white py-16 scroll-mt-20">
         <div className="mx-auto max-w-[1180px] px-5 lg:px-8">
           <div className="max-w-2xl">
             <span className="text-xs font-bold uppercase tracking-widest text-[#159b81]">
